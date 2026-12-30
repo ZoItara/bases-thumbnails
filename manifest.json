@@ -4,6 +4,6 @@
     "version": "1.0.0",
     "minAppVersion": "1.9.10",
     "description": "Show lightweight thumbnails in the Bases card view for smoother scrolling with large images.",
-    "author": "Nanieke van den Berg",
+    "author": "ZoItara",
     "isDesktopOnly": false
 }
